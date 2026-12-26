@@ -7,7 +7,9 @@ authors = [
     { name = "Thomas", email = "thomasfonferrier@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "streamlit>=1.69.0",
+]
 
 [project.scripts]
 llm-project = "llm_project:main"
